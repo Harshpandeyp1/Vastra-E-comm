@@ -8,7 +8,7 @@ Ai Agent will not work as the Api key is Expired.
 <img width="1899" height="923" alt="Screenshot 2026-06-18 005311" src="https://github.com/user-attachments/assets/4f949099-faf9-4a2f-b6cd-2bc9952ffbcb" />
 VASTRA — AI-Powered Agentic E-Commerce Platform
 
-> **Vastra** is an AI-powered agentic e-commerce platform that uses AI not only as a chatbot, but as an intelligent interface that can interact with real e-commerce functionality.
+> **Vastra** is an AI-powered agentic e-commerce platform that uses AI not only as a chatbot, but as an intelligent interface that can interact with real e-commerce functionality...
 
 Vastra provides two AI experiences:
 
